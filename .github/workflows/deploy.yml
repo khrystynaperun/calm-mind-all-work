@@ -36,6 +36,12 @@ jobs:
           cp *.html _site/
           cp -R assets _site/assets
           cp -R scripts _site/scripts
+          cp -R styles _site/styles
+          cp -R en _site/en
+          test -f _site/styles/theme.css
+          for page in index.html exercises.html questions.html contact.html thought-detective.html; do
+            test -f "_site/en/$page"
+          done
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3

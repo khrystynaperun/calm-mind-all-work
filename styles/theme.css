@@ -105,3 +105,7 @@ html.dark {
   border-color: #f87171;
   background-color: #450a0a;
 }
+
+.dark #thought-detective-form label:has(input:checked) {
+  background-color: #334155 !important;
+}

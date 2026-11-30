@@ -40,67 +40,67 @@
   }
 
   const caseLabels = {
-    mistake: "Помилка чи невдача",
-    criticism: "Критика",
-    conflict: "Конфлікт чи непорозуміння",
-    uncertainty: "Невизначеність",
-    other: "Інша ситуація"
+    mistake: "A mistake or setback",
+    criticism: "Criticism",
+    conflict: "A conflict or misunderstanding",
+    uncertainty: "Uncertainty",
+    other: "Something else"
   };
   const emotionLabels = {
-    anxiety: "Тривога",
-    sadness: "Сум",
-    anger: "Злість",
-    guilt: "Провина",
+    anxiety: "Anxiety",
+    sadness: "Sadness",
+    anger: "Anger",
+    guilt: "Guilt",
     other: ""
   };
   const casePrompts = {
     mistake: [
-      "Що саме не вийшло так, як хотілося?",
-      "Що було під твоїм контролем, а що — ні?"
+      "What did not go the way you hoped?",
+      "What was within your control, and what was not?"
     ],
     criticism: [
-      "Що саме було сказано, якщо відокремити слова від висновків?",
-      "Які ще пояснення можуть бути в цих слів?"
+      "What exactly was said, separate from the conclusions you drew?",
+      "What other explanations might there be for those words?"
     ],
     conflict: [
-      "Що ти знаєш про ситуацію напевно?",
-      "Якої частини історії ти можеш поки не знати?"
+      "What do you know for sure about the situation?",
+      "What part of the story might you not know yet?"
     ],
     uncertainty: [
-      "Що вже відомо, а що поки залишається невідомим?",
-      "Який маленький крок може додати ясності?"
+      "What is known so far, and what remains unknown?",
+      "What small step might bring a little more clarity?"
     ],
     other: [
-      "Які факти ти помічаєш?",
-      "Якої інформації може бракувати?"
+      "What facts do you notice?",
+      "What information might be missing?"
     ]
   };
   const caseIntros = {
-    mistake: "Опиши, що саме сталося. Спробуй відділити подію від оцінки себе.",
-    criticism: "Згадай, що саме було сказано. Можна описати без імен і подробиць.",
-    conflict: "Опиши ситуацію так, як ти її пам’ятаєш. Достатньо того, що вже відомо.",
-    uncertainty: "Що саме зараз здається невизначеним? Можна почати з того, що вже відомо.",
-    other: "Опиши ситуацію так, як пам’ятаєш її. Можна без імен і подробиць."
+    mistake: "Describe what happened, separating the event from any judgment about yourself.",
+    criticism: "Recall what was said. You can leave out names and details.",
+    conflict: "Describe the situation as you remember it. What you know so far is enough.",
+    uncertainty: "What feels uncertain right now? You can start with what you already know.",
+    other: "Describe the situation as you remember it. You can leave out names and details."
   };
   const emotionMessages = {
-    anxiety: "Тривогу можна помітити без потреби негайно її усувати.",
-    sadness: "Суму можна визнати й дати собі час — не обов’язково шукати рішення одразу.",
-    anger: "Злість може сигналізувати, що щось важливе для тебе. Можна дослідити її без осуду.",
-    guilt: "Почуття провини — це почуття, а не остаточний висновок про тебе.",
-    other: "Будь-яке почуття можна помітити без оцінки й без потреби його змінювати."
+    anxiety: "You can notice anxiety without having to make it go away right now.",
+    sadness: "You can acknowledge sadness and give yourself time. You do not need to find a solution right away.",
+    anger: "Anger can be a sign that something matters to you. You can explore it without judgment.",
+    guilt: "Guilt is a feeling, not a final verdict about who you are.",
+    other: "You can notice any feeling without judging it or trying to change it."
   };
   const convictionMessages = {
-    low: "Що змушує тебе вважати цю думку можливою? Чи є щось, що ти ще не врахував(-ла)?",
-    middle: "Які частини цієї думки — факти, а які можуть бути припущеннями?",
-    high: "Не потрібно змушувати себе сумніватися. Якої інформації може бракувати? Що б ти сказав(-ла) близькій людині?"
+    low: "What makes this thought seem possible? Is there anything you might not have considered yet?",
+    middle: "Which parts of this thought are facts, and which might be assumptions?",
+    high: "You do not have to force yourself to doubt the thought. What information might be missing? What would you say to someone you care about?"
   };
   const textFields = [
-    { id: "case-situation", label: "Ситуація" },
-    { id: "case-first-thought", label: "Перша думка" },
-    { id: "case-supporting-facts", label: "Що ніби підтверджує думку" },
-    { id: "case-other-facts", label: "Що може показувати інший бік" },
-    { id: "case-balanced-view", label: "Інший погляд" },
-    { id: "case-next-step", label: "Маленький наступний крок" }
+    { id: "case-situation", label: "Situation" },
+    { id: "case-first-thought", label: "First thought" },
+    { id: "case-supporting-facts", label: "What seems to support the thought" },
+    { id: "case-other-facts", label: "What might point to another side" },
+    { id: "case-balanced-view", label: "Another perspective" },
+    { id: "case-next-step", label: "A small next step" }
   ];
 
   let currentStep = 0;
@@ -126,18 +126,18 @@
     const reframeIntro = requiredElement("case-reframe-intro");
 
     contextPrompt.textContent = caseIntros[caseType] || caseIntros.other;
-    reframeHeading.textContent = mode === "deep" ? "Знайди інший погляд" : "Сформулюй інший погляд";
+    reframeHeading.textContent = mode === "deep" ? "Explore another perspective" : "Try another perspective";
     reframeIntro.textContent = mode === "deep"
-      ? "Не обов’язково бути позитивним(-ою). Спробуй лише сформулювати думку, яка враховує більше обставин."
-      : "Спираючись на ситуацію й першу думку, спробуй знайти ще одне можливе пояснення. Можна відповісти одним реченням.";
+      ? "You do not have to force a positive outlook. See if you can form a thought that takes more of the situation into account."
+      : "Based on the situation and your first thought, see if another explanation might fit too. One sentence is enough.";
     emotionGuidance.textContent = emotionMessages[emotion] || emotionMessages.other;
     convictionPrompt.textContent = confidence <= 2
       ? convictionMessages.low
       : confidence >= 4
         ? convictionMessages.high
         : convictionMessages.middle;
-    convictionValue.value = `${conviction.value} із 5`;
-    convictionValue.textContent = `${conviction.value} із 5`;
+    convictionValue.value = `${conviction.value} out of 5`;
+    convictionValue.textContent = `${conviction.value} out of 5`;
 
     evidencePrompts.replaceChildren();
     prompts.slice(0, visiblePromptCount).forEach((prompt) => {
@@ -160,7 +160,7 @@
 
     const visibleStep = currentStep + 1;
     const isLastStep = currentStep === route.length - 1;
-    stepCount.textContent = `Крок ${visibleStep} із ${route.length}`;
+    stepCount.textContent = `Step ${visibleStep} of ${route.length}`;
     progress.setAttribute("aria-valuenow", String(visibleStep));
     progress.setAttribute("aria-valuemax", String(route.length));
     progressFill.style.width = `${(visibleStep / route.length) * 100}%`;
@@ -192,8 +192,8 @@
     const mode = selectedValue("mode") || "quick";
     const caseType = selectedValue("caseType") || "other";
     const entries = [
-      { label: "Формат", value: mode === "deep" ? "Докладніше" : "Швидко" },
-      { label: "Тип ситуації", value: caseLabels[caseType] || caseLabels.other }
+      { label: "Format", value: mode === "deep" ? "More detail" : "Quick" },
+      { label: "Situation", value: caseLabels[caseType] || caseLabels.other }
     ];
 
     const includedFields = mode === "deep"
@@ -203,8 +203,8 @@
     if (mode === "deep") {
       const emotion = selectedValue("emotion") || "other";
       entries.push(
-        { label: "Почуття", value: emotionLabels[emotion] || "" },
-        { label: "Наскільки переконливою здається думка", value: `${conviction.value} із 5` }
+        { label: "Feeling", value: emotionLabels[emotion] || "" },
+        { label: "How believable the thought feels", value: `${conviction.value} out of 5` }
       );
     }
 
@@ -285,25 +285,25 @@
 
   copyButton.addEventListener("click", async () => {
     if (!summaryText) {
-      errorMessage.textContent = "Спочатку сформуй картку справи.";
+      errorMessage.textContent = "Create your summary first.";
       errorMessage.hidden = false;
       return;
     }
 
     if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
-      errorMessage.textContent = "Копіювання недоступне в цьому браузері. Виділи текст картки й скопіюй його вручну.";
+      errorMessage.textContent = "Copying is not available in this browser. Select the summary text and copy it manually.";
       errorMessage.hidden = false;
       return;
     }
 
     try {
       await navigator.clipboard.writeText(summaryText);
-      copyStatus.textContent = "Картку скопійовано.";
+      copyStatus.textContent = "Summary copied.";
       errorMessage.textContent = "";
       errorMessage.hidden = true;
     } catch (error) {
       console.error("Could not copy the thought detective summary.", error);
-      errorMessage.textContent = "Не вдалося скопіювати картку. Виділи текст і скопіюй його вручну.";
+      errorMessage.textContent = "Could not copy the summary. Select the text and copy it manually.";
       errorMessage.hidden = false;
     }
   });

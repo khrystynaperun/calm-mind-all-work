@@ -12,11 +12,14 @@
 
   const updateButtons = () => {
     const isDark = root.classList.contains("dark");
+    const themeAction = root.lang === "en"
+      ? `Switch to ${isDark ? "light" : "dark"} mode`
+      : `Увімкнути ${isDark ? "світлу" : "темну"} тему`;
 
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       button.setAttribute("aria-pressed", String(isDark));
-      button.setAttribute("aria-label", `Увімкнути ${isDark ? "світлу" : "темну"} тему`);
-      button.title = `Увімкнути ${isDark ? "світлу" : "темну"} тему`;
+      button.setAttribute("aria-label", themeAction);
+      button.title = themeAction;
       const icon = button.querySelector("i");
       if (icon) {
         icon.className = `fa-solid ${isDark ? "fa-sun" : "fa-moon"}`;

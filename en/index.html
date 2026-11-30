@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#7e22ce">
+    <meta name="description" content="Короткі вправи на основі КПТ, щоб підтримати себе у складний момент. Анонімно, просто і у власному темпі.">
+    <title>Calm Mind — поверни собі спокій</title>
+    <link rel="icon" type="image/png" href="../assets/Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <script>
+      tailwind.config = { darkMode: "class", theme: { extend: { fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] } } } };
+    </script>
+    <script src="../scripts/theme.js"></script>
+    <link rel="stylesheet" href="../styles/theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body class="bg-white font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <a href="#main" class="sr-only z-50 rounded-lg bg-white p-3 text-purple-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:ring-4 focus:ring-purple-950">
+      Перейти до основного вмісту
+    </a>
+
+    <header class="sticky top-0 z-40 border-b border-purple-100 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <a href="#top" class="inline-flex min-h-11 items-center gap-2 rounded-lg text-lg font-bold tracking-tight text-purple-950 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800" aria-label="Calm Mind — на початок">
+          <img src="../assets/Logo.png" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true">
+          Calm Mind
+        </a>
+
+        <nav aria-label="Основна навігація" class="hidden items-center gap-1 md:flex">
+          <a href="#about" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Про нас</a>
+          <a href="exercises.html" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Вправи</a>
+          <a href="thought-detective.html" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Детектив думок</a>
+          <a href="#reviews" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Відгуки</a>
+          <a href="questions.html" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Запитання</a>
+          <a href="contact.html" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Зворотній зв’язок</a>
+          <a href="#contact" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Фахова підтримка</a>
+        </nav>
+
+        <div class="hidden items-center gap-2 md:flex">
+          <button type="button" data-theme-toggle aria-label="Увімкнути темну тему" title="Увімкнути темну тему" aria-pressed="false" class="grid size-11 shrink-0 place-items-center rounded-xl border border-purple-200 bg-white text-purple-900 transition hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 dark:border-slate-600 dark:bg-slate-800 dark:text-purple-200 dark:hover:bg-slate-700">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <div class="flex items-center rounded-lg border border-purple-100 p-1 text-sm" aria-label="Мова сторінки">
+            <a href="../index.html" lang="uk" class="rounded-md px-2 py-1 font-semibold text-purple-800 hover:bg-purple-50" aria-label="Switch to Ukrainian">UA</a>
+            <span class="rounded-md bg-purple-100 px-2 py-1 font-semibold text-purple-950" aria-current="true">EN</span>
+          </div>
+          <a href="#contact" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition duration-200 hover:bg-red-700 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-950 focus-visible:shadow-md motion-reduce:transition-none">
+            <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+            Мені зараз погано
+          </a>
+        </div>
+
+        <details class="relative md:hidden">
+          <summary class="grid min-h-11 min-w-11 cursor-pointer list-none place-items-center rounded-lg text-purple-950 transition-colors duration-200 hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 motion-reduce:transition-none" aria-label="Меню навігації">
+            <i class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
+          </summary>
+          <nav aria-label="Мобільна навігація" class="absolute right-0 top-12 z-50 w-64 rounded-2xl border border-purple-100 bg-white p-3 shadow-md">
+            <a href="#about" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Про нас</a>
+            <a href="exercises.html" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Вправи</a>
+            <a href="thought-detective.html" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Детектив думок</a>
+            <a href="#reviews" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Відгуки</a>
+            <a href="questions.html" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Запитання</a>
+            <a href="contact.html" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium text-purple-800 hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Зворотній зв’язок</a>
+            <a href="#contact" class="flex min-h-11 items-center rounded-lg px-3 text-sm font-medium hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Фахова підтримка</a>
+            <a href="#contact" class="mt-2 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-red-600 px-3 text-sm font-semibold text-white shadow-sm transition duration-200 hover:bg-red-700 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-950 focus-visible:shadow-md motion-reduce:transition-none">
+              <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Мені зараз погано
+            </a>
+            <a href="../index.html" lang="en" class="mt-2 flex min-h-11 w-full items-center justify-center rounded-xl border border-purple-200 bg-white px-3 text-sm font-semibold text-purple-900 hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Grounding</a>
+            <button type="button" data-theme-toggle aria-label="Увімкнути темну тему" title="Увімкнути темну тему" aria-pressed="false" class="mt-2 flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-purple-200 bg-white px-3 text-sm font-semibold text-purple-900 hover:bg-purple-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 dark:border-slate-600 dark:bg-slate-800 dark:text-purple-200 dark:hover:bg-slate-700">
+              <i class="fa-solid fa-moon" aria-hidden="true"></i><span>Змінити тему</span>
+            </button>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="overflow-hidden bg-gradient-to-br from-purple-50 via-white to-purple-50/30">
+        <div class="mx-auto grid grid-cols-1 max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:px-8 lg:py-28">
+          <div>
+            <p class="mb-5 inline-flex min-h-8 items-center gap-2 rounded-full bg-yellow-100 px-3 py-1 text-sm font-semibold text-purple-950">
+              <span class="size-2 rounded-full bg-yellow-500" aria-hidden="true"></span>
+              Підтримка у твоєму темпі
+            </p>
+            <h1 class="max-w-xl text-4xl font-bold leading-tight tracking-tight text-purple-950 sm:text-5xl lg:text-6xl">
+              Поверни собі спокій
+              <span id="typed-text" class="block min-h-[1.2em] text-purple-700" aria-live="off">у своєму темпі</span>
+            </h1>
+            <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">
+              Короткі вправи на основі когнітивно-поведінкової терапії допоможуть знизити напругу, повернути увагу до теперішнього й упорядкувати думки — у власному темпі та без осуду.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="exercises.html" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-purple-700 px-6 py-3 font-bold text-white shadow-sm transition duration-200 hover:bg-purple-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 focus-visible:shadow-md motion-reduce:transition-none">
+                Перейти до вправи <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#about" class="inline-flex min-h-12 items-center justify-center rounded-xl border border-purple-200 bg-white px-6 py-3 font-semibold text-purple-900 shadow-sm transition duration-200 hover:bg-purple-50 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 focus-visible:shadow-md motion-reduce:transition-none">
+                Як це працює
+              </a>
+            </div>
+          </div>
+
+          <a href="thought-detective.html" aria-label="Відкрити інтерактивну вправу «Детектив думок»" class="group relative block overflow-hidden rounded-3xl border border-purple-100 bg-white p-6 shadow-xl shadow-purple-950/10 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-purple-950/15 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-700 motion-reduce:transform-none motion-reduce:transition-none sm:p-8">
+            <span class="absolute -right-10 -top-10 size-40 rounded-full bg-purple-50 transition duration-300 group-hover:scale-125 motion-reduce:transition-none" aria-hidden="true"></span>
+            <div class="relative">
+              <div class="flex items-start justify-between gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-2xl bg-purple-100 text-purple-800">
+                  <i class="fa-solid fa-magnifying-glass text-xl" aria-hidden="true"></i>
+                </span>
+                <span class="rounded-full bg-yellow-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-purple-950">Інтерактивна вправа</span>
+              </div>
+              <p class="mt-7 text-sm font-semibold text-purple-700">Думка — це версія, не вирок</p>
+              <h2 class="mt-2 text-2xl font-bold tracking-tight text-purple-950 sm:text-3xl">Стань детективом власних думок</h2>
+              <p class="mt-3 leading-7 text-slate-600">Розглянь ситуацію, зваж факти й спробуй знайти інший погляд — без оцінок і поспіху.</p>
+              <div class="mt-6 rounded-2xl border border-purple-100 bg-purple-50/70 p-4">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-white text-purple-700 shadow-sm" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span>
+                  <p class="text-sm font-medium leading-6 text-purple-950">«Які факти я знаю, а що лише припускаю?»</p>
+                </div>
+              </div>
+              <span class="mt-7 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-purple-700 px-5 py-3 font-bold text-white transition group-hover:bg-purple-800 motion-reduce:transition-none">
+                Спробувати вправу <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true"></i>
+              </span>
+              <p class="mt-3 text-center text-xs leading-5 text-slate-500">Без реєстрації. Відповіді не зберігаються.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="sos" aria-labelledby="sos-title" class="bg-purple-950">
+        <div class="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-8 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+          <div class="flex items-start gap-4">
+            <span class="grid size-12 shrink-0 place-items-center rounded-2xl bg-red-600 text-white" aria-hidden="true"><i class="fa-solid fa-heart-pulse text-xl"></i></span>
+            <div>
+              <h2 id="sos-title" class="text-xl font-bold text-white sm:text-2xl">Тривога накриває просто зараз?</h2>
+              <p class="mt-2 max-w-2xl leading-7 text-purple-100">Спробуй коротке заземлення, щоб повернути увагу до того, що поруч. Один маленький крок — уже підтримка.</p>
+            </div>
+          </div>
+          <a href="exercises.html#grounding" class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-red-600 px-5 py-3 font-semibold text-white shadow-sm transition duration-200 hover:bg-red-700 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300 focus-visible:shadow-md motion-reduce:transition-none">
+            Вправа на 3 хвилини <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="mx-auto flex max-w-7xl flex-wrap gap-x-6 gap-y-2 px-4 pb-8 text-sm text-purple-100 sm:px-6 lg:px-8" aria-label="Контакти екстреної допомоги">
+          <a href="tel:7333" class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">Lifeline Ukraine: 7333</a>
+          <a href="tel:112" class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">Екстрена допомога: 112</a>
+          <a href="tel:103" class="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">Швидка: 103</a>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-widest text-purple-700">Турбота без тиску</p>
+            <h2 id="about-title" class="mt-3 text-3xl font-bold tracking-tight text-purple-950 sm:text-4xl">Маленькі кроки, що мають сенс</h2>
+            <p class="mt-4 leading-7 text-slate-600">Calm Mind — простір для самодопомоги, а не тест на «правильні» почуття. Обирай тільки те, що підходить саме тобі.</p>
+          </div>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-2xl border border-purple-100 bg-purple-50/50 p-6 shadow-sm">
+              <span class="grid size-11 place-items-center rounded-xl bg-white text-purple-700 shadow-sm" aria-hidden="true"><i class="fa-solid fa-user-shield"></i></span>
+              <h3 class="mt-4 text-lg font-bold text-purple-950">Твій простір</h3>
+              <p class="mt-2 leading-6 text-slate-600">Можна користуватися вправами без профілю та розповідати тільки те, чим хочеться.</p>
+            </article>
+            <article class="rounded-2xl border border-purple-100 bg-purple-50/50 p-6 shadow-sm">
+              <span class="grid size-11 place-items-center rounded-xl bg-white text-purple-700 shadow-sm" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+              <h3 class="mt-4 text-lg font-bold text-purple-950">Підхід КПТ</h3>
+              <p class="mt-2 leading-6 text-slate-600">Інструменти спираються на принципи КПТ: помічати думки, емоції та власні реакції.</p>
+            </article>
+            <article class="rounded-2xl border border-purple-100 bg-purple-50/50 p-6 shadow-sm">
+              <span class="grid size-11 place-items-center rounded-xl bg-white text-purple-700 shadow-sm" aria-hidden="true"><i class="fa-solid fa-clock"></i></span>
+              <h3 class="mt-4 text-lg font-bold text-purple-950">Коли зручно</h3>
+              <p class="mt-2 leading-6 text-slate-600">Матеріали доступні онлайн у будь-який час. Вправу можна перервати або повторити.</p>
+            </article>
+            <article class="rounded-2xl border border-purple-100 bg-purple-50/50 p-6 shadow-sm">
+              <span class="grid size-11 place-items-center rounded-xl bg-white text-purple-700 shadow-sm" aria-hidden="true"><i class="fa-solid fa-feather-pointed"></i></span>
+              <h3 class="mt-4 text-lg font-bold text-purple-950">Без складних правил</h3>
+              <p class="mt-2 leading-6 text-slate-600">Зрозумілі кроки й короткі підказки — без оцінок, діагнозів і потреби «все виправити».</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="steps-title" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-widest text-purple-700">Без поспіху</p>
+            <h2 id="steps-title" class="mt-3 text-3xl font-bold tracking-tight text-purple-950 sm:text-4xl">Три прості кроки</h2>
+          </div>
+          <ol class="mt-10 grid gap-5 md:grid-cols-3">
+            <li class="rounded-2xl border border-purple-100 bg-white p-6 shadow-sm">
+              <span class="grid size-12 place-items-center rounded-full bg-purple-700 text-lg font-bold text-white" aria-label="Крок 1">1</span>
+              <h3 class="mt-5 text-xl font-bold text-purple-950">Обери вправу</h3>
+              <p class="mt-2 leading-7 text-slate-600">Дихання, заземлення або щоденник — орієнтуйся на те, що відчуваєш зараз.</p>
+            </li>
+            <li class="rounded-2xl border border-purple-100 bg-white p-6 shadow-sm">
+              <span class="grid size-12 place-items-center rounded-full bg-purple-700 text-lg font-bold text-white" aria-label="Крок 2">2</span>
+              <h3 class="mt-5 text-xl font-bold text-purple-950">Рухайся за підказкою</h3>
+              <p class="mt-2 leading-7 text-slate-600">Читайте кроки у своєму темпі. Можна зробити паузу, змінити вправу або зупинитися.</p>
+            </li>
+            <li class="rounded-2xl border border-purple-100 bg-white p-6 shadow-sm">
+              <span class="grid size-12 place-items-center rounded-full bg-purple-700 text-lg font-bold text-white" aria-label="Крок 3">3</span>
+              <h3 class="mt-5 text-xl font-bold text-purple-950">Поміть, що змінилося</h3>
+              <p class="mt-2 leading-7 text-slate-600">Не вимагай від себе миттєвого полегшення. Достатньо помітити свій стан із турботою.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="reviews" aria-labelledby="reviews-title" class="bg-purple-50/60 py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-widest text-purple-700">Досвід користування</p>
+            <h2 id="reviews-title" class="mt-3 text-3xl font-bold tracking-tight text-purple-950 sm:text-4xl">Враження від вправ Calm Mind</h2>
+            <p class="mt-4 leading-7 text-slate-600">Наведені відгуки та імена — приклади для демонстрації оформлення, а не реальні відгуки користувачів.</p>
+          </div>
+
+          <div class="swiper reviews-swiper mt-10" role="region" aria-label="Відгуки користувачів">
+            <div class="swiper-wrapper">
+              <article class="swiper-slide h-auto rounded-2xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
+                <div class="flex items-center gap-1 text-yellow-500" role="img" aria-label="Оцінка: 5 з 5 зірок">
+                  <span aria-hidden="true">★★★★★</span>
+                </div>
+                <blockquote class="mt-5 text-lg leading-8 text-slate-700">«Дихальна вправа допомагає мені зробити невелику паузу посеред напруженого дня. Подобається, що можна виконувати її у власному темпі.»</blockquote>
+                <footer class="mt-6 flex items-center gap-4 border-t border-purple-100 pt-5">
+                  <img class="size-12 rounded-full object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="Аватар Ірини" width="48" height="48" loading="lazy">
+                  <div>
+                    <p class="font-semibold text-purple-950">Ірина М.</p>
+                    <p class="text-sm text-slate-500">Приклад відгуку</p>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="swiper-slide h-auto rounded-2xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
+                <div class="flex items-center gap-1 text-yellow-500" role="img" aria-label="Оцінка: 5 з 5 зірок">
+                  <span aria-hidden="true">★★★★★</span>
+                </div>
+                <blockquote class="mt-5 text-lg leading-8 text-slate-700">«Вправа на заземлення — зрозуміла підказка, щоб звернути увагу на те, що навколо. Добре, що можна зупинитися будь-коли.»</blockquote>
+                <footer class="mt-6 flex items-center gap-4 border-t border-purple-100 pt-5">
+                  <img class="size-12 rounded-full object-cover" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="Аватар Андрія" width="48" height="48" loading="lazy">
+                  <div>
+                    <p class="font-semibold text-purple-950">Андрій К.</p>
+                    <p class="text-sm text-slate-500">Приклад відгуку</p>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="swiper-slide h-auto rounded-2xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
+                <div class="flex items-center gap-1 text-yellow-500" role="img" aria-label="Оцінка: 5 з 5 зірок">
+                  <span aria-hidden="true">★★★★★</span>
+                </div>
+                <blockquote class="mt-5 text-lg leading-8 text-slate-700">«Щоденник думок допоміг мені впорядкувати свої міркування. Цінно, що записи залишаються тільки в мене.»</blockquote>
+                <footer class="mt-6 flex items-center gap-4 border-t border-purple-100 pt-5">
+                  <img class="size-12 rounded-full object-cover" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="Аватар Олени" width="48" height="48" loading="lazy">
+                  <div>
+                    <p class="font-semibold text-purple-950">Олена С.</p>
+                    <p class="text-sm text-slate-500">Приклад відгуку</p>
+                  </div>
+                </footer>
+              </article>
+
+              <article class="swiper-slide h-auto rounded-2xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
+                <div class="flex items-center gap-1 text-yellow-500" role="img" aria-label="Оцінка: 5 з 5 зірок">
+                  <span aria-hidden="true">★★★★★</span>
+                </div>
+                <blockquote class="mt-5 text-lg leading-8 text-slate-700">«Мені зручно, що вправи короткі й доступні у будь-який час. Можна спробувати одну, а можна просто прочитати підказку.»</blockquote>
+                <footer class="mt-6 flex items-center gap-4 border-t border-purple-100 pt-5">
+                  <img class="size-12 rounded-full object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="Аватар Тараса" width="48" height="48" loading="lazy">
+                  <div>
+                    <p class="font-semibold text-purple-950">Тарас Б.</p>
+                    <p class="text-sm text-slate-500">Приклад відгуку</p>
+                  </div>
+                </footer>
+              </article>
+            </div>
+
+            <div class="mt-8 flex items-center justify-center gap-4">
+              <button type="button" class="reviews-prev grid size-11 shrink-0 place-items-center rounded-full border border-purple-200 bg-white text-purple-950 transition hover:bg-purple-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800" aria-label="Попередній відгук">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+              <div class="reviews-pagination flex items-center justify-center gap-2" aria-label="Пагінація відгуків"></div>
+              <button type="button" class="reviews-next grid size-11 shrink-0 place-items-center rounded-full border border-purple-200 bg-white text-purple-950 transition hover:bg-purple-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800" aria-label="Наступний відгук">
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" aria-labelledby="gallery-title" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-widest text-purple-700">Моменти турботи про себе</p>
+            <h2 id="gallery-title" class="mt-3 text-3xl font-bold tracking-tight text-purple-950 sm:text-4xl">Натхнення для спокійної паузи</h2>
+            <p class="mt-4 leading-7 text-slate-600">Кілька тихих образів, щоб зупинитися й перепочити.</p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-2 sm:gap-5">
+            <figure class="overflow-hidden rounded-2xl border border-purple-100 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md motion-reduce:transition-none">
+              <a href="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" data-fancybox="coffee-gallery" data-caption="Дихальна практика — кілька хвилин уваги до себе та теперішнього моменту.">
+                <img class="aspect-[4/3] w-full object-cover" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Людина виконує дихальну практику на природі" width="800" height="600" loading="lazy">
+              </a>
+              <figcaption class="p-2 text-xs leading-5 text-slate-600 sm:p-4 sm:text-sm sm:leading-6">Кілька хвилин спокійного дихання.</figcaption>
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl border border-purple-100 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md motion-reduce:transition-none">
+              <a href="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" data-fancybox="coffee-gallery" data-caption="Кілька рядків у щоденнику — простір помітити свої думки без осуду.">
+                <img class="aspect-[4/3] w-full object-cover" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Людина робить нотатки у блокноті" width="800" height="600" loading="lazy">
+              </a>
+              <figcaption class="p-2 text-xs leading-5 text-slate-600 sm:p-4 sm:text-sm sm:leading-6">Запиши думки у власному темпі.</figcaption>
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl border border-purple-100 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md motion-reduce:transition-none">
+              <a href="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" data-fancybox="coffee-gallery" data-caption="Прогулянка серед дерев допомагає повернути увагу до того, що поруч.">
+                <img class="aspect-[4/3] w-full object-cover" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Сонячне проміння крізь дерева у лісі" width="800" height="600" loading="lazy">
+              </a>
+              <figcaption class="p-2 text-xs leading-5 text-slate-600 sm:p-4 sm:text-sm sm:leading-6">Помічай звуки й відчуття навколо.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="next-step" aria-labelledby="next-step-title" class="bg-purple-950 py-16 sm:py-20">
+        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6 text-center shadow-md sm:p-10">
+            <span class="mx-auto grid size-12 place-items-center rounded-2xl bg-yellow-400 text-purple-950" aria-hidden="true"><i class="fa-solid fa-spa text-xl"></i></span>
+            <h2 id="next-step-title" class="mt-5 text-3xl font-bold tracking-tight text-white sm:text-4xl">Почни з одного маленького кроку</h2>
+            <p class="mx-auto mt-3 max-w-xl leading-7 text-purple-100">Обери вправу, яка відгукується саме зараз. Можна зупинитися будь-коли або просто прочитати підказки.</p>
+            <a href="exercises.html" class="mt-7 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-yellow-400 px-5 py-3 font-bold text-purple-950 shadow-sm transition duration-200 hover:bg-yellow-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-yellow-200 focus-visible:shadow-md motion-reduce:transition-none">
+              Обрати вправу <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title" class="bg-purple-50/60 py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-widest text-purple-700">Де шукати фахову підтримку</p>
+            <h2 id="contact-title" class="mt-3 text-3xl font-bold tracking-tight text-purple-950 sm:text-4xl">Якщо потрібна більша допомога</h2>
+            <p class="mt-4 leading-7 text-slate-600">Самодопомога може бути першим кроком, але не замінює професійної підтримки. За потреби зверніться до фахівця або місцевого центру психічного здоров’я. Центр на карті — один із можливих варіантів у Львові, наведений для орієнтиру.</p>
+          </div>
+
+          <div class="mt-8 grid gap-3 rounded-2xl border border-red-100 bg-red-50 p-4 sm:grid-cols-3" aria-label="Термінові контакти">
+            <a href="tel:112" class="flex min-h-16 items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 font-bold text-purple-950 shadow-sm hover:bg-red-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">
+              Екстрена допомога: 112 <i class="fa-solid fa-phone text-red-600" aria-hidden="true"></i>
+            </a>
+            <a href="tel:103" class="flex min-h-16 items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 font-bold text-purple-950 shadow-sm hover:bg-red-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">
+              Швидка медична допомога: 103 <i class="fa-solid fa-phone text-red-600" aria-hidden="true"></i>
+            </a>
+            <a href="tel:7333" class="flex min-h-16 items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 font-bold text-purple-950 shadow-sm hover:bg-red-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-red-300">
+              Lifeline Ukraine: 7333 <i class="fa-solid fa-phone text-red-600" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="mt-10 grid gap-6 lg:grid-cols-2">
+            <article class="flex flex-col rounded-2xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
+              <span class="grid size-12 place-items-center rounded-xl bg-purple-100 text-purple-800" aria-hidden="true"><i class="fa-solid fa-hospital text-xl"></i></span>
+              <h3 class="mt-5 text-xl font-bold text-purple-950">Центр психічного здоров’я</h3>
+              <p class="mt-2 leading-7 text-slate-600">при Шпиталі імені митрополита Шептицького</p>
+              <address class="mt-4 flex items-start gap-3 not-italic leading-7 text-slate-700">
+                <i class="fa-solid fa-location-dot mt-1 text-purple-700" aria-hidden="true"></i>
+                <span>вул. Озаркевича, 4, Львів</span>
+              </address>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A6%D0%B5%D0%BD%D1%82%D1%80%20%D0%BF%D1%81%D0%B8%D1%85%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%B4%D0%BE%D1%80%D0%B2%E2%80%99%D1%8F%20%D0%BF%D1%80%D0%B8%20%D0%A8%D0%BF%D0%B8%D1%82%D0%B0%D0%BB%D1%96%20%D1%96%D0%BC%D0%B5%D0%BD%D1%96%20%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B0%20%D0%A8%D0%B5%D0%BF%D1%82%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B2%D1%83%D0%BB.%20%D0%9E%D0%B7%D0%B0%D1%80%D0%BA%D0%B5%D0%B2%D0%B8%D1%87%D0%B0%2C%204%2C%20%D0%9B%D1%8C%D0%B2%D1%96%D0%B2" target="_blank" rel="noopener noreferrer" class="mt-auto inline-flex min-h-11 w-fit items-center gap-2 rounded-xl bg-purple-700 px-4 py-2 font-semibold text-white shadow-sm transition duration-200 hover:bg-purple-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800 focus-visible:shadow-md motion-reduce:transition-none">
+                Відкрити маршрут у Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-sm" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <!-- Google Maps integration: create the iframe only after the visitor explicitly asks to load the map. -->
+            <figure class="rounded-2xl border border-purple-100 bg-white p-3 shadow-sm sm:p-4">
+              <div class="aspect-video w-full overflow-hidden rounded-xl bg-slate-100">
+                <div data-media-embed class="h-full w-full bg-purple-50">
+                  <button type="button" data-media-trigger class="flex h-full w-full flex-col items-center justify-center gap-3 p-4 text-center text-purple-950 transition-colors hover:bg-purple-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-purple-800">
+                    <i class="fa-solid fa-map-location-dot text-4xl text-purple-700" aria-hidden="true"></i>
+                    <span class="font-semibold">Завантажити інтерактивну карту</span>
+                    <span class="text-sm text-slate-600">Карта Google Maps відкриється тут</span>
+                  </button>
+                  <template>
+                    <iframe
+                      class="h-full w-full border-0"
+                      data-src="https://www.google.com/maps?q=%D0%A6%D0%B5%D0%BD%D1%82%D1%80%20%D0%BF%D1%81%D0%B8%D1%85%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%B4%D0%BE%D1%80%D0%B2%E2%80%99%D1%8F%20%D0%BF%D1%80%D0%B8%20%D0%A8%D0%BF%D0%B8%D1%82%D0%B0%D0%BB%D1%96%20%D1%96%D0%BC%D0%B5%D0%BD%D1%96%20%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B0%20%D0%A8%D0%B5%D0%BF%D1%82%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B2%D1%83%D0%BB.%20%D0%9E%D0%B7%D0%B0%D1%80%D0%BA%D0%B5%D0%B2%D0%B8%D1%87%D0%B0%2C%204%2C%20%D0%9B%D1%8C%D0%B2%D1%96%D0%B2&amp;output=embed"
+                      title="Карта розташування Центру психічного здоров’я на вулиці Озаркевича, 4 у Львові"
+                      loading="lazy"
+                      referrerpolicy="no-referrer-when-downgrade"
+                      allowfullscreen
+                    ></iframe>
+                  </template>
+                </div>
+              </div>
+              <figcaption class="px-2 pt-3 text-sm leading-6 text-slate-600">Карта проїзду до Центру психічного здоров’я, вул. Озаркевича, 4.</figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <a href="#top" class="inline-flex min-h-11 items-center gap-2 rounded-lg text-lg font-bold text-purple-950 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">
+              <img src="../assets/Logo.png" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true">
+              Calm Mind
+            </a>
+            <p class="mt-3 max-w-xs leading-6 text-slate-600">Спокій розуму — це простір для уважності до себе, без поспіху та без осуду.</p>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold uppercase tracking-wide text-purple-950">Навігація</h2>
+            <ul class="mt-3 space-y-1">
+              <li><a href="#about" class="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Про Calm Mind</a></li>
+              <li><a href="exercises.html" class="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Вправи</a></li>
+              <li><a href="questions.html" class="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Запитання та відповіді</a></li>
+              <li><a href="contact.html" class="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Зворотній зв’язок</a></li>
+              <li><a href="#contact" class="inline-flex min-h-11 items-center text-slate-600 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Фахова допомога</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold uppercase tracking-wide text-purple-950">Підтримка та допомога</h2>
+            <ul class="mt-3 space-y-1 text-slate-600">
+              <li><a href="tel:7333" class="inline-flex min-h-11 items-center gap-2 font-semibold text-purple-800 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800"><i class="fa-solid fa-phone" aria-hidden="true"></i> Lifeline Ukraine: 7333</a></li>
+              <li><a href="tel:112" class="inline-flex min-h-11 items-center gap-2 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800"><i class="fa-solid fa-phone" aria-hidden="true"></i> Екстрена допомога: 112</a></li>
+              <li><a href="tel:103" class="inline-flex min-h-11 items-center gap-2 underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800"><i class="fa-solid fa-phone" aria-hidden="true"></i> Швидка медична допомога: 103</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold uppercase tracking-wide text-purple-950">Важливо</h2>
+            <p class="mt-3 leading-6 text-slate-600">Самодопомога не замінює фахової підтримки. У кризовій ситуації звернися до екстреної служби або близької людини.</p>
+            <a href="questions.html" class="mt-2 inline-flex min-h-11 items-center font-semibold text-purple-800 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Політика приватності та FAQ</a>
+          </div>
+        </div>
+        <div class="mt-10 flex flex-col gap-2 border-t border-purple-100 pt-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Calm Mind. Матеріали для самодопомоги.</p>
+          <a href="questions.html" class="inline-flex min-h-11 items-center underline-offset-4 hover:text-purple-800 hover:underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-800">Про приватність</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      Fancybox.bind('[data-fancybox="coffee-gallery"]', {
+        Carousel: {
+          transition: "fade"
+        },
+        Images: {
+          zoom: true
+        }
+      });
+
+      new Swiper(".reviews-swiper", {
+        a11y: {
+          paginationBulletMessage: "Перейти до відгуку {{index}}"
+        },
+        breakpoints: {
+          640: { slidesPerView: 2, spaceBetween: 20 },
+          1024: { slidesPerView: 3, spaceBetween: 24 }
+        },
+        loop: true,
+        autoplay: {
+          delay: 3500,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true
+        },
+        navigation: {
+          nextEl: ".reviews-next",
+          prevEl: ".reviews-prev"
+        },
+        pagination: {
+          el: ".reviews-pagination",
+          clickable: true,
+          bulletClass: "size-3 rounded-full bg-purple-300 opacity-100 transition",
+          bulletActiveClass: "!bg-purple-800"
+        },
+        slidesPerView: 1,
+        spaceBetween: 16
+      });
+
+      // Media integrations stay inert until the visitor activates their explicit load button.
+      document.querySelectorAll("[data-media-trigger]").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const container = trigger.closest("[data-media-embed]");
+          const template = container?.querySelector("template");
+          const iframeTemplate = template?.content.querySelector("iframe");
+          const source = iframeTemplate?.dataset.src;
+
+          if (!iframeTemplate || !source) {
+            throw new Error("Media embed is missing its iframe template or data-src.");
+          }
+
+          const iframe = iframeTemplate.cloneNode(true);
+          iframe.src = source;
+          iframe.removeAttribute("data-src");
+          trigger.replaceWith(iframe);
+        }, { once: true });
+      });
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      document.querySelectorAll("details").forEach((details) => {
+        const summary = details.querySelector(":scope > summary");
+        const panel = Array.from(details.children).find((child) => child !== summary);
+
+        if (!summary || !panel) {
+          return;
+        }
+
+        summary.addEventListener("click", (event) => {
+          if (reduceMotion.matches) {
+            return;
+          }
+
+          event.preventDefault();
+          if (details.dataset.animating === "true") {
+            return;
+          }
+
+          details.dataset.animating = "true";
+          const opening = !details.open;
+
+          if (opening) {
+            details.open = true;
+          }
+
+          const panelStyles = window.getComputedStyle(panel);
+          const paddingTop = Number.parseFloat(panelStyles.paddingTop);
+          const paddingBottom = Number.parseFloat(panelStyles.paddingBottom);
+          const paddingHeight = panelStyles.boxSizing === "border-box" ? 0 : paddingTop + paddingBottom;
+          const naturalHeight = panel.scrollHeight;
+          const contentHeight = naturalHeight - paddingHeight;
+          const currentContentHeight = panel.getBoundingClientRect().height - paddingHeight;
+          const animation = panel.animate(
+            [
+              {
+                height: `${opening ? 0 : currentContentHeight}px`,
+                paddingTop: `${opening ? 0 : paddingTop}px`,
+                paddingBottom: `${opening ? 0 : paddingBottom}px`,
+                opacity: opening ? 0 : 1,
+                overflow: "hidden"
+              },
+              {
+                height: `${opening ? contentHeight : 0}px`,
+                paddingTop: `${opening ? paddingTop : 0}px`,
+                paddingBottom: `${opening ? paddingBottom : 0}px`,
+                opacity: opening ? 1 : 0,
+                overflow: "hidden"
+              }
+            ],
+            { duration: 240, easing: "ease-in-out" }
+          );
+
+          animation.finished.then(() => {
+            if (!opening) {
+              details.open = false;
+            }
+            delete details.dataset.animating;
+          });
+        });
+      });
+
+      const typedText = document.querySelector("#typed-text");
+      if (reduceMotion.matches) {
+        typedText.textContent = "у своєму темпі";
+      } else {
+        new Typed(typedText, {
+          strings: ["у своєму темпі", "крок за кроком", "без осуду"],
+          typeSpeed: 45,
+          backSpeed: 25,
+          backDelay: 1600,
+          loop: true,
+          showCursor: false
+        });
+      }
+
+    </script>
+  </body>
+</html>

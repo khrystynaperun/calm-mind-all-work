@@ -1,0 +1,107 @@
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+.dark .bg-white,
+.dark [class~="bg-white/95"] {
+  background-color: #0f172a !important;
+}
+
+.dark [class~="bg-purple-50"],
+.dark [class^="bg-purple-50/"],
+.dark [class*=" bg-purple-50/"] {
+  background-color: #1e293b !important;
+}
+
+.dark [class~="bg-purple-100"],
+.dark [class^="bg-purple-100/"],
+.dark [class*=" bg-purple-100/"] {
+  background-color: #334155 !important;
+}
+
+.dark [class~="bg-purple-200"],
+.dark [class^="bg-purple-200/"],
+.dark [class*=" bg-purple-200/"] {
+  background-color: #475569 !important;
+}
+
+.dark .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, #1e1b4b, #0f172a, #1e1b4b) !important;
+}
+
+.dark .text-purple-950,
+.dark .text-purple-900 {
+  color: #f1f5f9 !important;
+}
+
+.dark [class~="bg-yellow-50"].text-purple-950,
+.dark [class~="bg-yellow-100"].text-purple-950,
+.dark [class~="bg-yellow-200"].text-purple-950,
+.dark [class~="bg-yellow-300"].text-purple-950,
+.dark [class~="bg-yellow-400"].text-purple-950,
+.dark [class~="bg-yellow-50"] .text-purple-950,
+.dark [class~="bg-yellow-100"] .text-purple-950,
+.dark [class~="bg-yellow-200"] .text-purple-950,
+.dark [class~="bg-yellow-300"] .text-purple-950,
+.dark [class~="bg-yellow-400"] .text-purple-950 {
+  color: #3b0764 !important;
+}
+
+.dark .text-purple-800,
+.dark .text-purple-700 {
+  color: #c4b5fd !important;
+}
+
+.dark .text-slate-800,
+.dark .text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dark [class*="border-purple-50"],
+.dark [class*="border-purple-100"],
+.dark [class*="border-purple-200"] {
+  border-color: #334155 !important;
+}
+
+.dark .divide-purple-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #334155 !important;
+}
+
+.dark [class*="hover:bg-purple-50"]:hover,
+.dark [class*="hover:bg-purple-100"]:hover {
+  background-color: #334155 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  border-color: #475569;
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8;
+}
+
+.dark .feedback-control[aria-invalid="true"] {
+  border-color: #f87171;
+  background-color: #450a0a;
+}

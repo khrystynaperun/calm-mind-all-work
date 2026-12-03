@@ -2,14 +2,6 @@
   const themeKey = "calm-mind-theme";
   const root = document.documentElement;
 
-  try {
-    if (localStorage.getItem(themeKey) === "dark") {
-      root.classList.add("dark");
-    }
-  } catch (error) {
-    console.warn("Could not read the saved theme preference.", error);
-  }
-
   const updateButtons = () => {
     const isDark = root.classList.contains("dark");
     const themeAction = root.lang === "en"

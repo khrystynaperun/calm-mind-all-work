@@ -1,0 +1,13 @@
+{
+  "name": "calm-mind",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i styles/tailwind.input.css -o styles/tailwind.css --minify && tailwindcss -c tailwind.home.config.js -i styles/tailwind.input.css -o styles/tailwind-home.css --minify && node tools/copy-fontawesome.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "6.5.2"
+  }
+}

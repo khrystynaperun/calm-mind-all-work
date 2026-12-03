@@ -6,6 +6,47 @@ html.dark {
   color-scheme: dark;
 }
 
+main > section:not(#top) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 40rem;
+}
+
+a[class].flex,
+a[class].inline-flex,
+a[class].grid,
+a[class].inline-grid,
+button[class],
+summary[class],
+[role="button"][class],
+nav a[class] {
+  min-width: 3rem;
+  min-height: 3rem;
+}
+
+.reviews-pagination .swiper-pagination-bullet {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  min-width: 3rem;
+  min-height: 3rem;
+  margin: 0 !important;
+  place-items: center;
+  background-color: transparent !important;
+}
+
+.reviews-pagination .swiper-pagination-bullet::before {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  background-color: #d8b4fe;
+  content: "";
+  transition: background-color 150ms ease;
+}
+
+.reviews-pagination .swiper-pagination-bullet-active::before {
+  background-color: #6b21a8;
+}
+
 .dark .bg-white,
 .dark [class~="bg-white/95"] {
   background-color: #0f172a !important;

@@ -7,23 +7,28 @@
     <meta name="description" content="Відповіді на часті запитання про вправи Calm Mind та самодопомогу.">
     <title>Запитання — Calm Mind</title>
     <link rel="icon" type="image/png" href="assets/Logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="styles/tailwind.css" as="style">
     <script>
-      tailwind.config = { darkMode: "class", theme: { extend: { fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] } } } };
+      try {
+        if (localStorage.getItem("calm-mind-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (error) {
+        console.warn("Could not read the saved theme preference.", error);
+      }
     </script>
-    <script src="scripts/theme.js"></script>
-    <link rel="stylesheet" href="styles/theme.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles/tailwind.css">
+    <script src="scripts/theme.js" defer></script>
+    <link rel="preload" as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
   </head>
   <body class="bg-white font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
     <a href="#main" class="sr-only z-50 rounded-lg bg-white p-3 text-purple-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:ring-4 focus:ring-purple-950">Перейти до основного вмісту</a>
     <header class="sticky top-0 z-40 border-b border-purple-100 bg-white/95 backdrop-blur">
       <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <a href="index.html" class="inline-flex min-h-11 items-center gap-2 rounded-lg text-lg font-bold tracking-tight text-purple-950">
-          <img src="assets/Logo.png" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true"> Calm Mind
+          <img src="assets/Logo.webp" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true"> Calm Mind
         </a>
         <nav aria-label="Основна навігація" class="hidden items-center gap-1 md:flex">
           <a href="index.html#about" class="min-h-11 rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-purple-50 hover:text-purple-800">Про нас</a>
@@ -86,7 +91,7 @@
         <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <a href="index.html" class="inline-flex min-h-11 items-center gap-2 rounded-lg text-lg font-bold text-purple-950">
-              <img src="assets/Logo.png" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true"> Calm Mind
+              <img src="assets/Logo.webp" alt="" class="size-10 shrink-0 rounded-xl object-contain" aria-hidden="true"> Calm Mind
             </a>
             <p class="mt-3 max-w-xs leading-6 text-slate-600">Спокій розуму — це простір для уважності до себе, без поспіху та без осуду.</p>
           </div>

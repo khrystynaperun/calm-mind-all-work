@@ -1,0 +1,29 @@
+.home-nav-desktop,
+.home-nav-controls {
+  display: none;
+}
+
+.home-nav-desktop {
+  gap: 0;
+}
+
+.home-nav-desktop a {
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
+  white-space: nowrap;
+}
+
+.home-nav-controls > a:last-child {
+  white-space: nowrap;
+}
+
+@media (min-width: 1280px) {
+  .home-nav-desktop,
+  .home-nav-controls {
+    display: flex;
+  }
+
+  .home-nav-mobile {
+    display: none;
+  }
+}
